@@ -1,0 +1,141 @@
+{
+ "mood": "正直",
+ "utc": "2026-11-28 18:07",
+ "errors": [
+  "hazards: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=30)"
+ ],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 6.7,
+    "place": "62 km NNW of Yelizovo, Russia",
+    "time": 1795871707475,
+    "alert": "green",
+    "depth": 191,
+    "mmi": 4.462,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 1
+   },
+   {
+    "mag": 5.0,
+    "place": "6 km WSW of Manhattan Beach, CA",
+    "time": 1795887029840,
+    "alert": "green",
+    "depth": 12.23,
+    "mmi": 5.284,
+    "cdi": 5.4,
+    "felt": 13111,
+    "tsunami": 1
+   },
+   {
+    "mag": 4,
+    "place": "10 km WSW of Point MacKenzie, Alaska",
+    "time": 1795846302401,
+    "alert": "green",
+    "depth": 39.5,
+    "mmi": 3.349,
+    "cdi": 4.1,
+    "felt": 1087,
+    "tsunami": 1
+   }
+  ],
+  "count": 243,
+  "m5_count": 6,
+  "max_mag": 6.7,
+  "top": [
+   {
+    "mag": 6.7,
+    "place": "62 km NNW of Yelizovo, Russia",
+    "time": 1795871707475,
+    "alert": "green",
+    "depth": 191,
+    "mmi": 4.462,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 1
+   },
+   {
+    "mag": 5.5,
+    "place": "189 km N of Hicks Bay, New Zealand",
+    "time": 1795885804081,
+    "alert": "green",
+    "depth": 10,
+    "mmi": 0,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.2,
+    "place": "169 km N of Hicks Bay, New Zealand",
+    "time": 1795887494430,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": [
+   {
+    "mag": 4.5,
+    "place": "Izu Islands, Japan region",
+    "time": 1795816048211,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.4,
+    "place": "Volcano Islands, Japan region",
+    "time": 1795825219976,
+    "alert": null,
+    "depth": 295.053,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ]
+ },
+ "flares": {
+  "count": 4,
+  "max_class": "C3.9"
+ },
+ "kp": {
+  "kp_max": 4.0
+ },
+ "wind": {
+  "wind_max": 648
+ },
+ "co2": {
+  "ppm": 430.81,
+  "date": "2026-11-27",
+  "year_change": 3.4
+ },
+ "seaice": {
+  "north": {
+   "extent": 9.55,
+   "date": "2026-11-27",
+   "change_5d": 0.37,
+   "vs_normal": -1.92
+  },
+  "south": {
+   "extent": 13.27,
+   "date": "2026-11-27",
+   "change_5d": -0.85,
+   "vs_normal": -1.14
+  }
+ },
+ "hazards": null,
+ "moon": {
+  "age": 18.8,
+  "ja": "欠けていく月",
+  "en": "waning gibbous"
+ }
+}
