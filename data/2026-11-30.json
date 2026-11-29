@@ -1,0 +1,184 @@
+{
+ "mood": "達観",
+ "utc": "2026-11-29 18:38",
+ "errors": [],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 4.5,
+    "place": "7 km WSW of Manhattan Beach, CA",
+    "time": 1795894881010,
+    "alert": "green",
+    "depth": 12.75,
+    "mmi": 5.145,
+    "cdi": 5.6,
+    "felt": 5496,
+    "tsunami": 1
+   },
+   {
+    "mag": 4.0,
+    "place": "5 km WSW of Hermosa Beach, CA",
+    "time": 1795925339870,
+    "alert": "green",
+    "depth": 12.35,
+    "mmi": 4.553,
+    "cdi": 4.1,
+    "felt": 2375,
+    "tsunami": 1
+   }
+  ],
+  "count": 306,
+  "m5_count": 9,
+  "max_mag": 5.4,
+  "top": [
+   {
+    "mag": 5.4,
+    "place": "170 km NW of Tobelo, Indonesia",
+    "time": 1795915850463,
+    "alert": "green",
+    "depth": 35,
+    "mmi": 2.896,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.3,
+    "place": "central Mid-Atlantic Ridge",
+    "time": 1795937699746,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.2,
+    "place": "171 km NW of Tobelo, Indonesia",
+    "time": 1795899806866,
+    "alert": null,
+    "depth": 33.526,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": [
+   {
+    "mag": 5,
+    "place": "36 km WNW of Naha, Japan",
+    "time": 1795925831625,
+    "alert": null,
+    "depth": 38.294,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.5,
+    "place": "Bonin Islands, Japan region",
+    "time": 1795893935317,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.4,
+    "place": "19 km ENE of Kuji, Japan",
+    "time": 1795906001214,
+    "alert": null,
+    "depth": 55.482,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ]
+ },
+ "flares": {
+  "count": 4,
+  "max_class": "B9.8"
+ },
+ "kp": {
+  "kp_max": 3.67
+ },
+ "wind": {
+  "wind_max": 648
+ },
+ "co2": {
+  "ppm": 430.8,
+  "date": "2026-11-28",
+  "year_change": 3.39
+ },
+ "seaice": {
+  "north": {
+   "extent": 9.54,
+   "date": "2026-11-28",
+   "change_5d": 0.31,
+   "vs_normal": -2.01
+  },
+  "south": {
+   "extent": 13.14,
+   "date": "2026-11-28",
+   "change_5d": -0.81,
+   "vs_normal": -1.09
+  }
+ },
+ "hazards": {
+  "count": 51,
+  "events": [
+   {
+    "type": "FL",
+    "kind_ja": "洪水",
+    "name": "Flood in Brazil",
+    "country": "Brazil",
+    "alert": "green",
+    "severity": "Magnitude 0 "
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 84129 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 32490 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 25408 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in South Africa",
+    "country": "South Africa",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 37676 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 19.9,
+  "ja": "欠けていく月",
+  "en": "waning gibbous"
+ }
+}
