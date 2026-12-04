@@ -1,0 +1,139 @@
+{
+ "mood": "達観",
+ "utc": "2026-12-04 18:55",
+ "errors": [],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 4.0,
+    "place": "7 km WSW of Manhattan Beach, CA",
+    "time": 1796328350510,
+    "alert": null,
+    "depth": 12.7,
+    "mmi": 3.627,
+    "cdi": 4.1,
+    "felt": 3056,
+    "tsunami": 0
+   }
+  ],
+  "count": 315,
+  "m5_count": 4,
+  "max_mag": 5.4,
+  "top": [
+   {
+    "mag": 5.4,
+    "place": "121 km S of Unalaska, Alaska",
+    "time": 1796354601690,
+    "alert": "green",
+    "depth": 17.493,
+    "mmi": 3.359,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.3,
+    "place": "113 km WNW of Lata, Solomon Islands",
+    "time": 1796388444141,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.1,
+    "place": "west of Macquarie Island",
+    "time": 1796382427348,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": []
+ },
+ "flares": {
+  "count": 9,
+  "max_class": "C1.4"
+ },
+ "kp": {
+  "kp_max": 3.33
+ },
+ "wind": {
+  "wind_max": 648
+ },
+ "co2": {
+  "ppm": 430.63,
+  "date": "2026-12-03",
+  "year_change": 3.81
+ },
+ "seaice": {
+  "north": {
+   "extent": 10.14,
+   "date": "2026-12-03",
+   "change_5d": 0.6,
+   "vs_normal": -1.88
+  },
+  "south": {
+   "extent": 11.87,
+   "date": "2026-12-03",
+   "change_5d": -1.28,
+   "vs_normal": -1.43
+  }
+ },
+ "hazards": {
+  "count": 53,
+  "events": [
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "BERTRAND-27",
+    "country": "",
+    "alert": "green",
+    "severity": "Tropical Cyclone (maximum wind speed of 232 km/h)"
+   },
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "XAVIER-26",
+    "country": "Solomon Islands",
+    "alert": "green",
+    "severity": "Tropical Storm (maximum wind speed of 83 km/h)"
+   },
+   {
+    "type": "FL",
+    "kind_ja": "洪水",
+    "name": "Flood in United States",
+    "country": "United States",
+    "alert": "green",
+    "severity": "Magnitude 0 "
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in South Sudan",
+    "country": "South Sudan",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5626 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in South Sudan",
+    "country": "South Sudan",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 6075 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 24.9,
+  "ja": "細い月",
+  "en": "waning crescent"
+ }
+}
