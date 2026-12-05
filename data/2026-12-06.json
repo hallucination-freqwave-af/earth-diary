@@ -1,0 +1,151 @@
+{
+ "mood": "正直",
+ "utc": "2026-12-05 18:44",
+ "errors": [],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 6.1,
+    "place": "southern East Pacific Rise",
+    "time": 1796449775412,
+    "alert": "green",
+    "depth": 10,
+    "mmi": 0,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "count": 260,
+  "m5_count": 2,
+  "max_mag": 6.4,
+  "top": [
+   {
+    "mag": 6.4,
+    "place": "Fiji region",
+    "time": 1796422557515,
+    "alert": "green",
+    "depth": 571,
+    "mmi": 2.128,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 6.1,
+    "place": "southern East Pacific Rise",
+    "time": 1796449775412,
+    "alert": "green",
+    "depth": 10,
+    "mmi": 0,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.9,
+    "place": "96 km SE of Ozernovskiy, Russia",
+    "time": 1796478959572,
+    "alert": null,
+    "depth": 56.238,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": [
+   {
+    "mag": 4.3,
+    "place": "92 km NNW of Hirara, Japan",
+    "time": 1796435725543,
+    "alert": null,
+    "depth": 121.594,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ]
+ },
+ "flares": {
+  "count": 3,
+  "max_class": "C1.5"
+ },
+ "kp": {
+  "kp_max": 3.0
+ },
+ "wind": {
+  "wind_max": 636
+ },
+ "co2": {
+  "ppm": 429.56,
+  "date": "2026-12-04",
+  "year_change": 3.55
+ },
+ "seaice": {
+  "north": {
+   "extent": 10.14,
+   "date": "2026-12-03",
+   "change_5d": 0.6,
+   "vs_normal": -1.88
+  },
+  "south": {
+   "extent": 11.87,
+   "date": "2026-12-03",
+   "change_5d": -1.28,
+   "vs_normal": -1.43
+  }
+ },
+ "hazards": {
+  "count": 54,
+  "events": [
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "BERTRAND-27",
+    "country": "",
+    "alert": "green",
+    "severity": "Tropical Cyclone (maximum wind speed of 222 km/h)"
+   },
+   {
+    "type": "FL",
+    "kind_ja": "洪水",
+    "name": "Flood in Türkiye",
+    "country": "Türkiye",
+    "alert": "green",
+    "severity": "Magnitude 0 "
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 6005 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 6022 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5096 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 25.9,
+  "ja": "細い月",
+  "en": "waning crescent"
+ }
+}
