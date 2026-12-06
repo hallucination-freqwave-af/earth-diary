@@ -1,0 +1,137 @@
+{
+ "mood": "達観",
+ "utc": "2026-12-06 18:40",
+ "errors": [
+  "co2: CO2が取れんかった: 404 Client Error: Not Found for url: https://scrippsco2.ucsd.edu/assets/data/atmospheric/stations/in_situ_co2/daily/daily_in_situ_co2_mlo.csv"
+ ],
+ "quakes": {
+  "grave": [],
+  "count": 223,
+  "m5_count": 4,
+  "max_mag": 5.6,
+  "top": [
+   {
+    "mag": 5.6,
+    "place": "D'Entrecasteaux Islands region",
+    "time": 1796559693670,
+    "alert": "green",
+    "depth": 10,
+    "mmi": 0,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.6,
+    "place": "108 km NNE of Bangkalan, Indonesia",
+    "time": 1796536999431,
+    "alert": "green",
+    "depth": 588.668,
+    "mmi": 1.332,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.3,
+    "place": "71 km NW of Baa, Indonesia",
+    "time": 1796578432141,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": [
+   {
+    "mag": 4.6,
+    "place": "103 km NNE of Tatsugō, Japan",
+    "time": 1796502518763,
+    "alert": null,
+    "depth": 74.381,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ]
+ },
+ "flares": {
+  "count": 2,
+  "max_class": "C1.5"
+ },
+ "kp": {
+  "kp_max": 3.33
+ },
+ "wind": {
+  "wind_max": 581
+ },
+ "co2": null,
+ "seaice": {
+  "north": {
+   "extent": 10.11,
+   "date": "2026-12-05",
+   "change_5d": 0.3,
+   "vs_normal": -2.06
+  },
+  "south": {
+   "extent": 11.31,
+   "date": "2026-12-05",
+   "change_5d": -1.29,
+   "vs_normal": -1.59
+  }
+ },
+ "hazards": {
+  "count": 59,
+  "events": [
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "BERTRAND-27",
+    "country": "",
+    "alert": "green",
+    "severity": "Tropical Cyclone (maximum wind speed of 232 km/h)"
+   },
+   {
+    "type": "FL",
+    "kind_ja": "洪水",
+    "name": "Flood in United States",
+    "country": "United States",
+    "alert": "green",
+    "severity": "Magnitude 0 "
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Nigeria",
+    "country": "Nigeria",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5776 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in South Sudan",
+    "country": "South Sudan",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5314 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Central African Republic, South Sudan, Sudan",
+    "country": "Central African Republic, South Sudan, Sudan",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 6440 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 26.9,
+  "ja": "細い月",
+  "en": "waning crescent"
+ }
+}
