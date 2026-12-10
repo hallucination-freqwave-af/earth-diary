@@ -1,0 +1,139 @@
+{
+ "mood": "達観",
+ "utc": "2026-12-10 00:47",
+ "errors": [],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 3.4,
+    "place": "4 km WSW of Colma, CA",
+    "time": 1796832407990,
+    "alert": null,
+    "depth": 9.95,
+    "mmi": 3.91,
+    "cdi": 3.6,
+    "felt": 5367,
+    "tsunami": 0
+   }
+  ],
+  "count": 244,
+  "m5_count": 6,
+  "max_mag": 5.9,
+  "top": [
+   {
+    "mag": 5.9,
+    "place": "western Indian-Antarctic Ridge",
+    "time": 1796827745132,
+    "alert": "green",
+    "depth": 10,
+    "mmi": 0,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.3,
+    "place": "268 km SSE of Tabiauan, Philippines",
+    "time": 1796814438213,
+    "alert": null,
+    "depth": 544.101,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.1,
+    "place": "37 km S of Kimbe, Papua New Guinea",
+    "time": 1796852505367,
+    "alert": null,
+    "depth": 101.723,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": []
+ },
+ "flares": {
+  "count": 6,
+  "max_class": "C1.6"
+ },
+ "kp": {
+  "kp_max": 2.67
+ },
+ "wind": {
+  "wind_max": 507
+ },
+ "co2": {
+  "ppm": 431.34,
+  "date": "2026-12-08",
+  "year_change": 3.12
+ },
+ "seaice": {
+  "north": {
+   "extent": 10.53,
+   "date": "2026-12-08",
+   "change_5d": 0.4,
+   "vs_normal": -1.84
+  },
+  "south": {
+   "extent": 10.78,
+   "date": "2026-12-08",
+   "change_5d": -1.09,
+   "vs_normal": -1.51
+  }
+ },
+ "hazards": {
+  "count": 80,
+  "events": [
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "BERTRAND-27",
+    "country": "",
+    "alert": "green",
+    "severity": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)"
+   },
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "KAANI-26",
+    "country": "",
+    "alert": "green",
+    "severity": "Tropical Storm (maximum wind speed of 120 km/h)"
+   },
+   {
+    "type": "FL",
+    "kind_ja": "洪水",
+    "name": "Flood in Indonesia",
+    "country": "Indonesia",
+    "alert": "green",
+    "severity": "Magnitude 0 "
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5574 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5445 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 0.6,
+  "ja": "新月",
+  "en": "new moon"
+ }
+}
