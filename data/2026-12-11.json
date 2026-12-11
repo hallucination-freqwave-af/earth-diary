@@ -1,0 +1,86 @@
+{
+ "mood": "達観",
+ "utc": "2026-12-11 03:16",
+ "errors": [],
+ "quakes": {
+  "grave": [],
+  "count": 256,
+  "m5_count": 2,
+  "max_mag": 5.1,
+  "top": [
+   {
+    "mag": 5.1,
+    "place": "Pulau Pulau Tanimbar, Indonesia",
+    "time": 1796919733584,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5,
+    "place": "81 km S of Panguna, Papua New Guinea",
+    "time": 1796955427302,
+    "alert": null,
+    "depth": 35,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.9,
+    "place": "110 km E of Gualaquiza, Ecuador",
+    "time": 1796908591602,
+    "alert": null,
+    "depth": 10,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": []
+ },
+ "flares": {
+  "count": 8,
+  "max_class": "C2.0"
+ },
+ "kp": {
+  "kp_max": 3.0
+ },
+ "wind": {
+  "wind_max": 555
+ },
+ "co2": {
+  "ppm": 430.85,
+  "date": "2026-12-09",
+  "year_change": 3.1
+ },
+ "seaice": {
+  "north": {
+   "extent": 10.5,
+   "date": "2026-12-09",
+   "change_5d": 0.36,
+   "vs_normal": -1.95
+  },
+  "south": {
+   "extent": 10.42,
+   "date": "2026-12-09",
+   "change_5d": -1.19,
+   "vs_normal": -1.65
+  }
+ },
+ "hazards": {
+  "count": 0,
+  "events": [],
+  "grave": []
+ },
+ "moon": {
+  "age": 1.7,
+  "ja": "三日月",
+  "en": "waxing crescent"
+ }
+}
