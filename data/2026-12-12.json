@@ -1,0 +1,173 @@
+{
+ "mood": "達観",
+ "utc": "2026-12-12 03:12",
+ "errors": [
+  "seaice: 海氷が取れんかった: HTTPSConnectionPool(host='masie_web.apps.nsidc.org', port=443): Max retries exceeded with url: /pub/DATASETS/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v4.0.csv (Caused by NameResolutionError(\"HTTPSConnection(host='masie_web.apps.nsidc.org', port=443): Failed to resolve 'masie_web.apps.nsidc.org' ([Errno -2] Name or service not known)\"))"
+ ],
+ "quakes": {
+  "grave": [
+   {
+    "mag": 5.2,
+    "place": "8 km NNW of Minto, Alaska",
+    "time": 1796965244616,
+    "alert": "green",
+    "depth": 5,
+    "mmi": 5.46,
+    "cdi": 5.4,
+    "felt": 1298,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.1,
+    "place": "238 km W of Adak, Alaska",
+    "time": 1796995200264,
+    "alert": null,
+    "depth": 10,
+    "mmi": 6.337,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 1
+   }
+  ],
+  "count": 264,
+  "m5_count": 5,
+  "max_mag": 5.2,
+  "top": [
+   {
+    "mag": 5.2,
+    "place": "8 km NNW of Minto, Alaska",
+    "time": 1796965244616,
+    "alert": "green",
+    "depth": 5,
+    "mmi": 5.46,
+    "cdi": 5.4,
+    "felt": 1298,
+    "tsunami": 0
+   },
+   {
+    "mag": 5.1,
+    "place": "238 km W of Adak, Alaska",
+    "time": 1796995200264,
+    "alert": null,
+    "depth": 10,
+    "mmi": 6.337,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 1
+   },
+   {
+    "mag": 5,
+    "place": "178 km NW of Tobelo, Indonesia",
+    "time": 1797038431651,
+    "alert": null,
+    "depth": 35,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ],
+  "near_japan": [
+   {
+    "mag": 5,
+    "place": "104 km E of Tomioka, Japan",
+    "time": 1797004409259,
+    "alert": null,
+    "depth": 29.626,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   },
+   {
+    "mag": 5,
+    "place": "77 km ENE of Mutsu, Japan",
+    "time": 1796993902665,
+    "alert": null,
+    "depth": 88.951,
+    "mmi": 3.868,
+    "cdi": 3.4,
+    "felt": 1,
+    "tsunami": 0
+   },
+   {
+    "mag": 4.8,
+    "place": "53 km E of Onagawa Chō, Japan",
+    "time": 1796974824492,
+    "alert": null,
+    "depth": 55.523,
+    "mmi": null,
+    "cdi": null,
+    "felt": null,
+    "tsunami": 0
+   }
+  ]
+ },
+ "flares": {
+  "count": 4,
+  "max_class": "C9.7"
+ },
+ "kp": {
+  "kp_max": 2.67
+ },
+ "wind": {
+  "wind_max": 544
+ },
+ "co2": {
+  "ppm": 429.75,
+  "date": "2026-12-10",
+  "year_change": 2.98
+ },
+ "seaice": null,
+ "hazards": {
+  "count": 92,
+  "events": [
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "BERTRAND-27",
+    "country": "",
+    "alert": "green",
+    "severity": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)"
+   },
+   {
+    "type": "TC",
+    "kind_ja": "台風・サイクロン",
+    "name": "SEVEN-26",
+    "country": "Cook Islands",
+    "alert": "green",
+    "severity": "Tropical Storm (maximum wind speed of 148 km/h)"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 9858 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 6203 ha"
+   },
+   {
+    "type": "WF",
+    "kind_ja": "山火事",
+    "name": "Forest fires in Australia",
+    "country": "Australia",
+    "alert": "green",
+    "severity": "Green impact for forestfire in 5016 ha"
+   }
+  ],
+  "grave": []
+ },
+ "moon": {
+  "age": 2.7,
+  "ja": "三日月",
+  "en": "waxing crescent"
+ }
+}
